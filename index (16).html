@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101a28"><meta name="description" content="مسابقة تفاعلية في حالات المادة">
+<title>تحدي حالات المادة | الدورق الكيميائي</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1421;--panel:#132236;--edge:#2b415a;--text:#f0f7fc;--muted:#a9bdcf;--accent:#73e2c3;--gold:#ffd78c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 90% 0%,#183b46 0%,transparent 44%),radial-gradient(ellipse at 0% 80%,#1c2649 0%,transparent 38%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh;line-height:1.65}
+.shell{max-width:960px;margin:auto;padding:30px 22px 20px;min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:1px solid #314559;gap:12px}.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--accent);font-size:17px}.brand svg{width:36px;height:36px}.course{font-size:14px;color:var(--muted)}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:34px 0}
+.card{width:100%;background:linear-gradient(145deg,#172c40,#111d30);border:1px solid var(--edge);border-radius:24px;padding:36px;box-shadow:0 20px 70px #0003;overflow:hidden}
+.hero{text-align:center;padding:40px 34px}.eyebrow{color:var(--accent);font-size:14px;font-weight:bold;letter-spacing:.2px}.pill{display:inline-block;padding:5px 14px;border:1px solid #487b7c;border-radius:30px;background:#133f3d;color:#b4ffe8;font-size:14px}
+h1{font-size:clamp(31px,5vw,52px);margin:12px 0 0;line-height:1.3}h2{font-size:clamp(22px,3.6vw,30px);margin:20px 0 22px;line-height:1.6}p{margin:10px 0;color:var(--muted);font-size:17px}
+.visual{width:100%;max-width:390px;margin:12px auto 20px;display:block}.facts{display:flex;justify-content:center;gap:12px;margin:24px 0;flex-wrap:wrap}.fact{min-width:120px;border:1px solid var(--edge);border-radius:14px;padding:9px 15px;color:var(--muted);font-size:14px}.fact strong{display:block;font-size:23px;color:var(--text)}
+button{font:inherit;cursor:pointer;border:0;font-weight:bold;transition:background .15s,border .15s,transform .15s}button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.primary{padding:14px 30px;border-radius:12px;background:var(--accent);color:#06271f;font-size:18px;min-width:180px}.primary:hover{background:#a2f6dd;transform:translateY(-1px)}.secondary{padding:12px 20px;border-radius:12px;border:1px solid var(--edge);background:#223348;color:var(--text)}.secondary:hover{background:#29445d}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:15px;color:var(--muted)}.score{color:var(--gold);font-weight:bold}.track{height:8px;background:#26394f;margin:15px 0 24px;border-radius:20px;overflow:hidden}.fill{background:var(--accent);height:100%;transition:width .3s;border-radius:20px}.options{display:grid;grid-template-columns:1fr 1fr;gap:12px}.option{color:var(--text);border:1px solid #38506b;background:#1c3045;text-align:right;min-height:74px;padding:15px 16px;border-radius:13px;display:flex;align-items:center;gap:13px;font-size:16px;line-height:1.5}.option:hover:not(:disabled){background:#28435a;border-color:var(--accent)}.letter{border:1px solid #597287;border-radius:9px;min-width:33px;height:33px;display:grid;place-items:center;color:#b6cbdc}.option.correct{background:#163d35;border-color:#73e2c3;color:#b4ffe6}.option.incorrect{background:#452a39;border-color:#f29499;color:#ffc6c8}.option:disabled{cursor:default}.feedback{margin:18px 0 0;padding:14px 18px;background:#0c1a29;border-radius:12px;border-right:4px solid var(--accent);color:#dce9f3}.feedback.bad{border-color:#f29499}.actions{display:flex;justify-content:flex-end;align-items:center;margin-top:24px;gap:10px}.hidden{display:none!important}.result{text-align:center}.ring{width:150px;height:150px;margin:25px auto;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--accent) var(--pct),#30465a 0);position:relative}.ring:before{content:"";position:absolute;inset:11px;background:#142336;border-radius:50%}.ring span{position:relative;font-size:36px;font-weight:bold}.review{text-align:right;margin-top:26px;border-top:1px solid var(--edge);padding-top:16px}.review-item{padding:13px 0;border-bottom:1px solid #293f55}.review-item p{font-size:14px;margin:3px 0}.review-item strong{font-size:16px}.good{color:var(--accent)}.badtext{color:#f7a3a9}.result .actions{justify-content:center;flex-wrap:wrap}
+footer{text-align:center;color:#afc3d4;font-size:15px;border-top:1px solid #314559;padding:20px 0 0}footer strong{color:#e4eef7;font-weight:normal}footer div{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+@media(max-width:570px){.shell{padding:20px 14px 15px}.card{padding:24px 18px;border-radius:18px}main{padding:23px 0}.options{grid-template-columns:1fr}.option{min-height:60px}.hero{padding:32px 18px}.course{font-size:12px}footer div{gap:2px;flex-direction:column}.brand{font-size:15px}.brand svg{width:29px;height:29px}}
+</style>
+</head>
+<body><div class="shell">
+<header><div class="brand"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M14 4h12M17 4v13L7 31c-2 3 0 5 3 5h20c3 0 5-2 3-5L23 17V4M12 25h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="29" r="2" fill="currentColor"/><circle cx="23" cy="32" r="1.5" fill="currentColor"/></svg>الدورق الكيميائي</div><div class="course">كيمياء 1-2 · الفصل السادس</div></header>
+<main>
+<section id="welcome" class="card hero">
+<span class="pill">المراجعة التفاعلية</span>
+<svg class="visual" viewBox="0 0 390 134" role="img" aria-label="تمثيل جسيمات المادة الصلبة والسائلة والغازية">
+<defs><radialGradient id="particle" cx="30%" cy="30%"><stop stop-color="#d2fff2"/><stop offset="1" stop-color="#43a995"/></radialGradient></defs>
+<g fill="#102235" stroke="#48737f" stroke-width="1.4"><rect x="10" y="7" width="112" height="104" rx="14"/><rect x="139" y="7" width="112" height="104" rx="14"/><rect x="268" y="7" width="112" height="104" rx="14"/></g>
+<g fill="url(#particle)">
+<circle cx="34" cy="36" r="10"/><circle cx="66" cy="36" r="10"/><circle cx="98" cy="36" r="10"/><circle cx="34" cy="61" r="10"/><circle cx="66" cy="61" r="10"/><circle cx="98" cy="61" r="10"/><circle cx="34" cy="86" r="10"/><circle cx="66" cy="86" r="10"/><circle cx="98" cy="86" r="10"/>
+<circle cx="155" cy="85" r="10"/><circle cx="179" cy="76" r="10"/><circle cx="208" cy="86" r="10"/><circle cx="235" cy="89" r="10"/><circle cx="167" cy="101" r="9"/><circle cx="193" cy="99" r="9"/><circle cx="224" cy="103" r="7"/><circle cx="224" cy="64" r="9"/>
+<circle cx="282" cy="23" r="7"/><circle cx="345" cy="40" r="7"/><circle cx="310" cy="60" r="7"/><circle cx="361" cy="88" r="7"/><circle cx="290" cy="96" r="7"/>
+</g><g font-size="12" fill="#a9bdcf" text-anchor="middle"><text x="66" y="129">صلب</text><text x="195" y="129">سائل</text><text x="324" y="129">غاز</text></g></svg>
+<h1>تحدي حالات المادة</h1><p>اختبري فهمك للمفاهيم الرئيسة في الفصل السادس.</p>
+
+<button class="primary" id="start" style="margin-top:24px">ابدئي التحدي</button>
+
+</section>
+<section id="quiz" class="card hidden" aria-label="الأسئلة">
+<div class="meta"><span id="count"></span><span class="score" id="score"></span></div><div class="track" role="progressbar" aria-label="تقدم المسابقة" aria-valuemin="0" aria-valuemax="10" id="progress"><div class="fill" id="fill"></div></div>
+<span class="pill" id="topic"></span><h2 id="question" tabindex="-1"></h2><div id="options" class="options"></div>
+<div id="feedback" class="feedback hidden" role="status"></div>
+<div class="actions"><button id="next" class="primary hidden">السؤال التالي</button></div>
+</section>
+<section id="results" class="card result hidden"><span class="pill">اكتمل التحدي</span><h1 id="resultTitle"></h1><div class="ring" id="ring"><span id="finalScore"></span></div><p id="message"></p><div class="actions"><button id="again" class="primary">إعادة التحدي</button><button id="reviewBtn" class="secondary">مراجعة الإجابات</button></div><div id="review" class="review hidden"></div></section>
+</main>
+<footer><div><strong>معلمة المقرر: أ. مشاعل القحطاني</strong><strong>مديرة المدرسة: أ. منيرة العصيمي</strong></div>الثانوية العشرون بشرق الدمام</footer></div>
+<script>
+const questions=[
+{topic:'الغازات',q:'وفقًا لنظرية الحركة الجزيئية، ما سبب قابلية الغازات للانضغاط؟',a:['كبر حجم جسيماتها','وجود فراغات كبيرة بين جسيماتها','قوة التجاذب الكبيرة بين جسيماتها','ثبات جسيماتها في مواقع محددة'],c:1,e:'توجد فراغات كبيرة بين جسيمات الغاز، لذا يمكن تقليل المسافة بينها بالضغط.'},
+{topic:'الغازات',q:'أي الغازات الآتية أسرع انتشارًا عند درجة الحرارة نفسها؟',a:['O₂ (32 g/mol)','CO₂ (44 g/mol)','N₂ (28 g/mol)','He (4 g/mol)'],c:3,e:'وفق قانون جراهام يكون الغاز ذو الكتلة المولية الأقل أسرع انتشارًا.'},
+{topic:'الغازات',q:'إذا كان الضغط الجزئي لغاز الأكسجين 30 kPa ولغاز النيتروجين 70 kPa، فما الضغط الكلي للخليط؟',a:['100 kPa','40 kPa','70 kPa','30 kPa'],c:0,e:'ينص قانون دالتون على أن الضغط الكلي يساوي مجموع الضغوط الجزئية: 30 + 70 = 100 kPa.'},
+{topic:'قوى التجاذب',q:'ما القوى التي تنشأ نتيجة التوزيع غير المتساوي المؤقت للإلكترونات؟',a:['الرابطة الأيونية','القوى الثنائية القطبية','قوى التشتت','الرابطة الهيدروجينية'],c:2,e:'تنشأ قوى التشتت نتيجة تكون أقطاب مؤقتة بسبب التوزيع غير المتساوي للإلكترونات.'},
+{topic:'قوى التجاذب',q:'أي المواد الآتية تتكون بين جزيئاتها روابط هيدروجينية؟',a:['CH₄','H₂O','Cl₂','CO₂'],c:1,e:'في الماء ترتبط ذرات الهيدروجين تساهميًا بالأكسجين، فتتكون روابط هيدروجينية بين جزيئاته.'},
+{topic:'المواد السائلة والصلبة',q:'لماذا تحتفظ المادة الصلبة بشكلها وحجمها؟',a:['لأن جسيماتها لا تتحرك إطلاقًا','لأن جسيماتها متباعدة جدًا','لأن قوى التجاذب بين جسيماتها منعدمة','لأن جسيماتها تهتز في مواقع ثابتة'],c:3,e:'تقيّد قوى التجاذب القوية حركة جسيمات المادة الصلبة، فتظل تهتز في مواقعها.'},
+{topic:'المواد السائلة والصلبة',q:'ماذا يحدث للزوجة معظم السوائل عند ارتفاع درجة حرارتها؟',a:['تقل','تزداد','تبقى ثابتة دائمًا','تتحول إلى توتر سطحي'],c:0,e:'تزداد الطاقة الحركية للجسيمات بارتفاع درجة الحرارة، فتقل مقاومة السائل للانسياب.'},
+{topic:'تغيرات الحالة الفيزيائية',q:'أي تغيرات الحالة الفيزيائية الآتية يحتاج إلى امتصاص الطاقة؟',a:['التجمد','التكاثف','الانصهار','الترسب'],c:2,e:'تمتص المادة الطاقة للتغلب على قوى التجاذب بين جسيماتها عند الانصهار.'},
+{topic:'تغيرات الحالة الفيزيائية',q:'ما اسم تحول المادة من الحالة الغازية مباشرة إلى الحالة الصلبة؟',a:['التسامي','الترسب','التبخر','التجمد'],c:1,e:'الترسب هو تحول المادة من الحالة الغازية إلى الحالة الصلبة مباشرة، وهو تغير طارد للطاقة.'},
+{topic:'تغيرات الحالة الفيزيائية',q:'ما النقطة التي تتواجد فيها حالات المادة الثلاث في حالة اتزان معًا في مخطط الحالة الفيزيائية؟',a:['درجة الغليان','النقطة الحرجة','درجة الانصهار','النقطة الثلاثية'],c:3,e:'النقطة الثلاثية تمثل درجة الحرارة والضغط اللذين توجد عندهما المادة في الحالات الثلاث في اتزان.'}
+];
+const $=id=>document.getElementById(id);
+let index=0, score=0, answers=[], locked=false;
+function view(id){['welcome','quiz','results'].forEach(s=>$(s).classList.toggle('hidden',s!==id));window.scrollTo(0,0)}
+function begin(){index=0;score=0;answers=[];render();view('quiz');$('question').focus()}
+function render(){locked=false;const item=questions[index];$('count').textContent='السؤال '+(index+1)+' من '+questions.length;$('score').textContent='النقاط: '+score+' / 10';$('fill').style.width=(index+1)*10+'%';$('progress').setAttribute('aria-valuenow',index+1);$('topic').textContent=item.topic;$('question').textContent=item.q;$('options').replaceChildren();$('feedback').className='feedback hidden';$('next').classList.add('hidden');$('next').textContent=index===9?'عرض النتيجة':'السؤال التالي';item.a.forEach((answer,i)=>{const b=document.createElement('button');b.className='option';const l=document.createElement('span');l.className='letter';l.textContent=['أ','ب','ج','د'][i];const t=document.createElement('span');t.textContent=answer;t.dir='auto';b.append(l,t);b.onclick=()=>choose(i);$('options').append(b)})}
+function choose(i){if(locked)return;locked=true;const item=questions[index], correct=i===item.c;answers.push(i);if(correct)score++;[...$('options').children].forEach((b,j)=>{b.disabled=true;if(j===item.c)b.classList.add('correct');else if(j===i)b.classList.add('incorrect')});$('score').textContent='النقاط: '+score+' / 10';$('feedback').className='feedback'+(correct?'':' bad');$('feedback').textContent=(correct?'أحسنتِ! إجابة صحيحة. ':'إجابة غير صحيحة. ')+item.e;$('next').classList.remove('hidden');$('next').focus()}
+function result(){view('results');$('ring').style.setProperty('--pct',score*10+'%');$('finalScore').textContent=score+' / 10';$('resultTitle').textContent=score===10?'إتقان رائع!':score>=8?'أداء مميز!':score>=5?'تقدم جيد!':'واصلي المحاولة!';$('message').textContent=score===10?'أجبتِ عن جميع الأسئلة بشكل صحيح.':'أجبتِ عن '+score+' من 10 أسئلة بشكل صحيح. راجعي الإجابات لتثبيت المفاهيم.';$('review').classList.add('hidden');$('reviewBtn').textContent='مراجعة الإجابات';$('review').replaceChildren();questions.forEach((q,i)=>{const div=document.createElement('div');div.className='review-item';const title=document.createElement('strong');title.textContent=(i+1)+'. '+q.q;const p=document.createElement('p');p.className=answers[i]===q.c?'good':'badtext';p.textContent='إجابتك: '+q.a[answers[i]]+(answers[i]===q.c?' (صحيحة)':' (غير صحيحة)');const e=document.createElement('p');e.textContent='الإجابة الصحيحة: '+q.a[q.c]+' — '+q.e;div.append(title,p,e);$('review').append(div)})}
+$('start').onclick=begin;$('again').onclick=begin;$('next').onclick=()=>{if(!locked)return;if(index===9)result();else{index++;render();$('question').focus()}};$('reviewBtn').onclick=()=>{const show=$('review').classList.toggle('hidden');$('reviewBtn').textContent=show?'مراجعة الإجابات':'إخفاء المراجعة'};
+</script></body></html>
